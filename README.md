@@ -430,46 +430,6 @@ Git • GitHub • Docker • Vercel • Railway
 
 ---
 
-# 📊 GitHub Statistics
-
-<div align="center">
-
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=Shrawan-Kumar-Gupta&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&rank_icon=github" />
-
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Shrawan-Kumar-Gupta&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" />
-
-</div>
-
-<br>
-
-<div align="center">
-
-<img width="70%" src="https://streak-stats.demolab.com?user=Shrawan-Kumar-Gupta&theme=tokyonight&hide_border=true" />
-
-</div>
-
----
-
-# 📈 GitHub Contribution Activity
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Shrawan-Kumar-Gupta&theme=tokyo-night&hide_border=true&area=true" width="95%" alt="GitHub Contribution Graph"/>
-
-</div>
-
----
-
-# 🐍 My Contribution Snake
-
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/Shrawan-Kumar-Gupta/Shrawan-Kumar-Gupta/output/github-contribution-grid-snake.svg" alt="GitHub Contribution Snake" width="90%"/>
-
-</div>
-
----
-
 # 🧠 My Learning Philosophy
 
 <div align="center">
@@ -521,4 +481,3 @@ Git • GitHub • Docker • Vercel • Railway
 <img src="https://capsule-render.vercel.app/api?type=waving&height=150&color=0:0F2027,50:203A43,100:2C5364&section=footer" width="100%"/>
 
 </div>
-
