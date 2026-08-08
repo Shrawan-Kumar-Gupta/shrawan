@@ -1,159 +1,52 @@
+<!-- ===================== HEADER ===================== -->
+
 <div align="center">
 
-# 👋 Hi, I'm Shrawan Kumar Gupta
+<img src="https://capsule-render.vercel.app/api?type=waving&height=200&color=0:0f2027,50:203a43,100:2c5364&text=Shrawan%20Kumar%20Gupta&fontSize=42&fontColor=ffffff&fontAlignY=35&desc=BSc.%20CSIT%20Student%20%7C%20Full%20Stack%20Developer%20%7C%20AI%20%26%20ML%20Enthusiast&descAlignY=60&descSize=18&animation=fadeIn"/>
 
-### BSc. CSIT Student | Full Stack Developer | AI & ML Enthusiast
+<br>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=180&section=header&text=Shrawan%20Kumar%20Gupta&fontSize=40&fontAlignY=35&desc=Building%20Projects%20%7C%20Learning%20%7C%20Growing&descAlignY=55&descAlign=50"/>
+<a href="https://git.io/typing-svg">
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=00F7FF&center=true&vCenter=true&width=750&lines=Welcome+to+my+GitHub+profile+%F0%9F%91%8B;I+love+building+real-world+projects+%F0%9F%9A%80;Full+Stack+Development+%F0%9F%92%BB;Exploring+Artificial+Intelligence+%F0%9F%A4%96;Learning+%7C+Building+%7C+Improving+every+day+%F0%9F%94%A5" />
+</a>
+
+<br><br>
+
+<img src="https://komarev.com/ghpvc/?username=Shrawan-071&label=Profile%20Views&color=0e75b6&style=for-the-badge" />
 
 </div>
 
----
+<br>
+
+<!-- ===================== ABOUT ME ===================== -->
 
 ## 👨‍💻 About Me
 
-I'm **Shrawan Kumar Gupta**, a BSc. CSIT student from Nepal who enjoys
-building practical software projects and exploring modern technologies.
+<img align="right" width="350" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif"/>
 
-- 🎓 Currently studying **BSc. CSIT**
-- 💻 Interested in **Full Stack Development**
-- 🤖 Exploring **Artificial Intelligence & Machine Learning**
-- 🌐 Building web applications and interactive projects
-- 🚀 Interested in turning ideas into real-world products
-- 📚 Continuously learning new technologies
-- 🇳🇵 Based in Nepal
+Hi! I'm **Shrawan Kumar Gupta**, a **BSc. CSIT student from Nepal** who enjoys turning ideas into real-world applications.
 
----
+I'm passionate about **software development, web technologies, artificial intelligence, and problem solving**.
 
-## 🛠️ Technical Skills
+### 🚀 What I Do
 
-### 💻 Languages
+- 💻 Build modern and responsive web applications
+- 🌐 Work with frontend and backend technologies
+- 🤖 Explore Artificial Intelligence & Machine Learning
+- 🗄️ Work with relational and NoSQL databases
+- 🚀 Deploy applications and experiment with cloud platforms
+- 🧠 Learn new technologies by building projects
+- 🔧 Solve problems and improve existing applications
 
-<p>
-<img src="https://skillicons.dev/icons?i=python,js,html,css,java,c,cpp" />
-</p>
+### 🎯 Current Focus
 
-### 🌐 Web Development
-
-<p>
-<img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,express,flask,vite" />
-</p>
-
-### 🤖 AI / Machine Learning
-
-<p>
-<img src="https://skillicons.dev/icons?i=python,tensorflow" />
-</p>
-
-### 🗄️ Databases
-
-<p>
-<img src="https://skillicons.dev/icons?i=mysql,sqlite,mongodb" />
-</p>
-
-### ⚙️ Tools & Technologies
-
-<p>
-<img src="https://skillicons.dev/icons?i=git,github,docker,postman,vscode,linux" />
-</p>
-
----
-
-## 🚀 Featured Projects
-
-### 🎮 Tug of War
-
-A multiplayer quiz-based game containing Nepali riddles and questions
-across different difficulty levels.
-
-🔗 **Live:** [Tug of War](https://tug-of-war-production-770d.up.railway.app/)
-
-🔗 **Repository:** [GitHub](https://github.com/Shrawan-071/-Tug-of-War-)
-
----
-
-### 💰 Expense Tracker
-
-A web-based expense management application built with Flask and SQLite.
-
-**Tech:** Python • Flask • SQLite
-
----
-
-### 🧹 SafeBites
-
-A smart waste management system designed to provide a practical
-approach to waste management.
-
----
-
-### 💱 Currency Converter
-
-A web application for converting currencies with a simple and
-responsive interface.
-
----
-
-## 📊 GitHub Statistics
-
-<p align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=Shrawan-071&show_icons=true&theme=tokyonight&hide_border=true"/>
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=Shrawan-071&theme=tokyonight&hide_border=true"/>
-
-</p>
-
----
-
-## 📈 Most Used Languages
-
-<p align="center">
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Shrawan-071&layout=compact&theme=tokyonight&hide_border=true"/>
-
-</p>
-
----
-
-## 🐍 Contribution Graph
-
-<p align="center">
-
-<img src="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake.svg"/>
-
-</p>
-
----
-
-## 🌐 Connect With Me
-
-<p align="center">
-
-<a href="https://github.com/Shrawan-071">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
-<a href="https://www.linkedin.com/">
-<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-
-<a href="mailto:YOUR_EMAIL@gmail.com">
-<img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
-
-<a href="https://www.instagram.com/YOUR_USERNAME/">
-<img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/>
-</a>
-
-</p>
-
----
-
-<div align="center">
-
-### 💡 "Code. Learn. Build. Repeat."
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer"/>
-
-</div>
+```text
+Full Stack Development
+        ↓
+Artificial Intelligence
+        ↓
+Machine Learning
+        ↓
+Real-World Projects
+        ↓
+Continuous Learning
